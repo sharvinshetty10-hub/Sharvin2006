@@ -1,4 +1,4 @@
-class Aniketh:
+
 
     def __init__(self):
         self.name = "Sharvin Shetty"
